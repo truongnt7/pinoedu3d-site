@@ -1,0 +1,6 @@
+# Cloudflare Pages (optional alternative to Vercel)
+# After `npx wrangler login`, deploy with:
+#   npm run build && npx wrangler pages deploy dist --project-name=pinoedu3d
+name = "pinoedu3d"
+compatibility_date = "2025-12-01"
+pages_build_output_dir = "dist"
